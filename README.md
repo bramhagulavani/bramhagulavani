@@ -20,7 +20,7 @@ class BramhaGulavani:
         self.role     = "AI/ML Engineer & Full-Stack Dev"
         self.uni      = "VIT Pune — CSE (AI/ML)"
         self.cgpa     = 9.35  # 🔥 not bad huh
-        <!-- self.sgpa     = 9.62  # 📈 going up -->
+
         self.diploma  = "93.72%"
         self.sem6     = "94%"
         self.cr       = True  # class rep, obviously
