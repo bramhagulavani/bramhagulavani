@@ -19,8 +19,8 @@ class BramhaGulavani:
         self.name     = "Bramha Vinayak Gulavani"
         self.role     = "AI/ML Engineer & Full-Stack Dev"
         self.uni      = "VIT Pune — CSE (AI/ML)"
-        self.cgpa     = 9.48  # 🔥 not bad huh
-        self.sgpa     = 9.62  # 📈 going up
+        self.cgpa     = 9.35  # 🔥 not bad huh
+        <!-- self.sgpa     = 9.62  # 📈 going up -->
         self.diploma  = "93.72%"
         self.sem6     = "94%"
         self.cr       = True  # class rep, obviously
@@ -50,7 +50,7 @@ class BramhaGulavani:
 | 💼 | React Intern @ iGAP |
 | 🌐 | SWE Intern @ Maxgen |
 | 📈 | Diploma — 93.72% Top Performer |
-| 🎖️ | CGPA 9.48 — Academic Excellence |
+| 🎖️ | CGPA 9.35 — Academic Excellence |
 | 🚀 | Direct 2nd Year via Merit |
 
 <br/>
